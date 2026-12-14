@@ -1,3 +1,5 @@
+> **Semaphore IDs in this file are dead.** The Sea Pegasus project was deleted, and since the 2026-12-13 Semaphore renumbering **project 2 is Sea Hercules** (environment 4 is one of its environments). Never run the `/api/project/2/...` examples below.
+>
 > **DECOMMISSIONED 2026-10-14.** The only migrated workload (Minecraft Bedrock
 > "ReenChree Bedrock Server") now runs on the Hercules `minecraft` VM —
 > see sea-hercules-ansible/CLAUDE.md "Minecraft VM". Semaphore project 2 is
